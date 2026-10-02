@@ -125,3 +125,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/yofriendfromschool1/S
 
 ---
 *Last Updated: July 5th, 2026*
+
+https://ko-fi.com/yofriendfromschool1
+Monero: 87315N5qiXYcFNMF9V3N22a2aMZJrBAK452UVs9wj12uNbFscRzaET3Um8VF8JyCacWCqTgQseSaeYRoQUapD6g2BA4gJa8
+BTC: bc1pwyvcepa5scygmluyvxfk2smfkhsfru975y2js2yyzvegvn8p6w7qs7m0ca
